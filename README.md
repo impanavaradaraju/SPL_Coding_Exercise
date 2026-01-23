@@ -1,3 +1,7 @@
+## Note: script files are renamed with .txt extension due to email attachment restrictions; please rename back to .ps1 before running.
+- main.ps1 -> main.ps1.txt
+- Reporting_script.ps1 -> Reporting_script.ps1.txt
+
 ## Requirement SPL_Coding_Exercise
 Create a small script or application that programmatically retrieves data then cleans and normalizes that data for a downstream 
 
